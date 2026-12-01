@@ -23,7 +23,7 @@ jobs:
         os: [windows-latest, ubuntu-latest]
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           version: "0.12.23"
       - name: Install the pinned environment
@@ -48,7 +48,7 @@ jobs:
         os: [windows-latest, ubuntu-latest]
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Install as a user would
         # A runner's preinstalled Python may bundle an unpatched SQLite: use uv's build, as the docs do.
         run: uv tool install --managed-python --python 3.13 .
